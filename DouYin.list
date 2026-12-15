@@ -1,6 +1,6 @@
 # DouYin direct rules
 # Policy: DIRECT. Place before TikTok/proxy and GEOIP rules.
-# Built 2026-12-15 from public ByteDance domain sets; kelee original was Cloudflare-blocked to Muse browser.
+# bdurl.net added 2026-12-15: dig.bdurl.net was REJECTed while Douyin comments failed to load.
 DOMAIN-SUFFIX,douyin.com
 DOMAIN-SUFFIX,douyincdn.com
 DOMAIN-SUFFIX,douyinpic.com
@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,pstatp.com
 DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,bytecdn.cn
+DOMAIN-SUFFIX,bdurl.net
 DOMAIN-SUFFIX,zijieapi.com
 DOMAIN-SUFFIX,zijieimg.com
 DOMAIN-SUFFIX,zjcdn.com
