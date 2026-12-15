@@ -1,0 +1,8 @@
+# 中文 Siri，建议策略 DIRECT
+# 落到海外节点中文普通话 Siri 会报错；不要对这些域名开 MITM
+DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,siri.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN,api2.smoot.apple.com
+DOMAIN-SUFFIX,ls.apple.com
+DOMAIN,gspe1-ssl.ls.apple.com

@@ -1,0 +1,9 @@
+# Apple Intelligence / PCC 云端推理，建议策略为美区固定节点
+# 注意：PCC 需要 UDP 443（OHTTP），与全局 disable-udp-ports = 443 冲突，二选一
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,issuer.apple.com
+DOMAIN,ropes.apple.com
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,app.apple.com

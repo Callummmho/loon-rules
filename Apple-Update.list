@@ -1,0 +1,14 @@
+# 系统更新检查与下载，建议策略 DIRECT
+# 注意：网上很多规则集把这些域名 REJECT 来屏蔽更新，那样设置里就检查不了更新
+DOMAIN,mesu.apple.com
+DOMAIN,gdmf.apple.com
+DOMAIN,gdmf-ados.apple.com
+DOMAIN,xp.apple.com
+DOMAIN,appldnld.apple.com
+DOMAIN,updates-http.cdn-apple.com
+DOMAIN,swscan.apple.com
+DOMAIN,swdist.apple.com
+DOMAIN,swcdn.apple.com
+DOMAIN,swquery.apple.com
+DOMAIN,swdownload.apple.com
+DOMAIN-SUFFIX,cdn-apple.com

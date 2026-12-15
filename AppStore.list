@@ -1,0 +1,10 @@
+# App Store 商店与下载，建议策略 DIRECT
+# 账号地区由 Apple ID 决定，不靠出口 IP；下载走国内 CDN 最快
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,appstore.apple.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,itunes-apple.com.akadns.net
+DOMAIN,buy.itunes.apple.com
+DOMAIN,p27-buy.itunes.apple.com
+DOMAIN-SUFFIX,apple.com.akadns.net
