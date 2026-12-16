@@ -1,0 +1,9 @@
+# YouTube rules
+# Policy: airport fixed manual node (not RackNerd/WARP). Added 2026-12-16: notifications only arrived after switching off RackNerd.
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN,youtubei.googleapis.com
+DOMAIN-SUFFIX,yt3.ggpht.com
+DOMAIN-SUFFIX,youtube-nocookie.com
