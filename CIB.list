@@ -1,0 +1,5 @@
+# 兴业银行 DIRECT
+# cib.com.cn 覆盖官网/手机银行/网银全部子域名
+DOMAIN-SUFFIX,cib.com.cn
+DOMAIN-SUFFIX,cibfintech.com
+DOMAIN-SUFFIX,cib.com
