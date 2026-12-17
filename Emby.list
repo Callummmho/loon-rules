@@ -1,0 +1,24 @@
+# Emby direct rules
+# Policy: DIRECT. Ho's Emby servers, cleaned 2026-12-13.
+DOMAIN-SUFFIX,random.ouonet.org
+DOMAIN-SUFFIX,hohai.eu.org
+DOMAIN-SUFFIX,fd.255432.de5.net
+DOMAIN-SUFFIX,fd.255432.cc.cd
+DOMAIN-SUFFIX,fd.dirige.de5.net
+DOMAIN-SUFFIX,embys.dpdns.org
+DOMAIN-SUFFIX,liuerao.dpdns.org
+DOMAIN-SUFFIX,liuer.bbroot.com
+DOMAIN-SUFFIX,liuer.indevs.in
+DOMAIN-SUFFIX,dolby.dpdns.org
+DOMAIN-SUFFIX,sadchicktv.com
+DOMAIN-SUFFIX,okemby.org
+DOMAIN-SUFFIX,emby.noomi.eu.cc
+DOMAIN-SUFFIX,ok.draxy.eu.cc
+DOMAIN-SUFFIX,eemby.cc.cd
+DOMAIN-SUFFIX,ok.66666320.xyz
+DOMAIN-SUFFIX,ok3.lris625.top
+DOMAIN-SUFFIX,okemby.wangjunqiang.indevs.in
+DOMAIN-SUFFIX,vip.kebyn.cc
+DOMAIN-SUFFIX,hohai.lris625.top
+DOMAIN-SUFFIX,ap-cn01.emby.bangumi.ca
+DOMAIN-SUFFIX,ap-cn02.emby.bangumi.ca
